@@ -9,10 +9,14 @@
 - 通过小练习和小项目巩固所学
 
 ## 目录结构
+
+```
 Python-study/
-├── basics/ # 基础语法练习
-├── exercises/ # 刷题与练习
-└── projects/ # 小项目
+├── basics/        # 基础语法练习
+├── exercises/     # 刷题与练习
+└── projects/      # 小项目
+```
+
 
 ## 学习计划
 
