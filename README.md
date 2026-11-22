@@ -1,1 +1,1 @@
-# 3DMedSegX
+# Pyhon-study
