@@ -12,9 +12,7 @@
 
 ```
 Python-study/
-├── basics/        # 基础语法练习
-├── exercises/     # 刷题与练习
-└── projects/      # 小项目
+└── basics/        # 基础语法练习与配套练习（day01 ~ day04）
 ```
 
 
